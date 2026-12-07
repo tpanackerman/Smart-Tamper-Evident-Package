@@ -1,0 +1,17 @@
+#CRC Codes for initially generated config files -- do not modify!
+dmadrv_config.h=281221886
+sl_board_control_config.h=269123602
+sl_clock_manager_oscillator_config.h=-637086358
+sl_clock_manager_tree_config.h=-607839057
+sl_core_config.h=-2018153270
+sl_debug_swo_config.h=1207363231
+sl_device_init_dcdc_config.h=467347643
+sl_device_init_emu_config.h=1238190016
+sl_i2cspm_sensor_config.h=1356646559
+sl_icm20689_config.h=110151076
+sl_icm40627_config.h=690903959
+sl_iostream_usart_vcom_config.h=1315730232
+sl_memory_manager_region_config.h=990835082
+sl_mx25_flash_shutdown_eusart_config.h=-1849494191
+sl_sleeptimer_config.h=847044378
+ustimer_config.h=487428516
